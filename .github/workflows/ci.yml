@@ -29,4 +29,4 @@ jobs:
           npm --prefix web run build
 
       - name: Validate Compose file
-        run: docker compose config --quiet
+        run: docker compose --env-file .env.example config --quiet
