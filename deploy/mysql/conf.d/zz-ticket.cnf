@@ -1,0 +1,20 @@
+[mysqld]
+# UTF-8 everywhere
+character-set-server = utf8mb4
+collation-server = utf8mb4_0900_ai_ci
+default-time-zone = '+08:00'
+
+# Chinese full-text search (ngram). Must be set before creating the index.
+ngram_token_size = 2
+
+# Small self-hosted footprint. Raise these for busy instances.
+max_connections = 200
+innodb_buffer_pool_size = 256M
+innodb_redo_log_capacity = 256M
+
+# Skip reverse DNS lookups.
+skip-name-resolve
+lower_case_table_names = 0
+
+[client]
+default-character-set = utf8mb4

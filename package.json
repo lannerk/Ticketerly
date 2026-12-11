@@ -1,0 +1,21 @@
+{
+  "name": "ticketerly",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Self-hosted ticket tracker for humans and AI agents",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lannerk/Ticketerly.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server ci && npm --prefix web ci",
+    "build": "npm --prefix server run build && npm --prefix web run build",
+    "test:e2e": "node tests/e2e.mjs",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev"
+  }
+}
